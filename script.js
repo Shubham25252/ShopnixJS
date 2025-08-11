@@ -1,0 +1,23 @@
+$(document).ready(function(){
+    $("#next-1").click(function(){
+        $("#step-1").addClass("d-none");
+        $("#step-2").removeClass("d-none");
+    });
+    $("#back-2").click(function(){
+        $("#step-2").addClass("d-none");
+        $("#step-1").removeClass("d-none");
+    });
+    $("#next-2").click(function(){
+        $("#step-2").addClass("d-none");
+        $("#step-3").removeClass("d-none");
+    });
+    $("#back-3").click(function(){
+        $("#step-3").addClass("d-none");
+        $("#step-2").removeClass("d-none");
+    });
+
+    $(".theme-card").click(function(){
+        $(".theme-card").removeClass("selected");
+        $(this).addClass("selected");
+    });
+});

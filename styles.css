@@ -1,0 +1,27 @@
+
+.theme-card {
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+.theme-card.selected {
+    border-color: #0d6efd;
+    box-shadow: 0 0 10px rgba(13,110,253,0.3);
+}
+.scroll-box {
+    max-height: 400px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+.scroll-box::-webkit-scrollbar {
+    width: 6px;
+}
+.scroll-box::-webkit-scrollbar-thumb {
+    background-color: #0d6efd;
+    border-radius: 3px;
+}
+.container {
+  max-width: 1000px; /* keeps content centered and not stretched on large screens */
+}
+.form-control, .btn {
+  margin-bottom: 1rem; /* space between inputs */
+}
